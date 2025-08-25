@@ -1,0 +1,12 @@
+{
+  "name": "test2-ytp-auto-fetch",
+  "packageDirectories": [
+    {
+      "path": "force-app",
+      "default": true
+    }
+  ],
+  "namespace": "",
+  "sourceApiVersion": "59.0",
+  "sfdcLoginUrl": "https://test.salesforce.com"
+}
